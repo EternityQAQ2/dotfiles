@@ -1,0 +1,22 @@
+# Sensitive files — do NOT commit
+*.pem
+*.key
+*id_rsa*
+*id_ed25519*
+known_hosts
+authorized_keys
+
+# API tokens / secrets
+*_TOKEN*
+*_SECRET*
+*_PASSWORD*
+*.env
+.env.*
+
+# Backup files
+*.bak
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+[Added Associations]
+text/plain=gvim-3.desktop;gvim-2.desktop;
+
+[Default Applications]
+text/plain=gvim-3.desktop;
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
