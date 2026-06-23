@@ -1,0 +1,66 @@
+{
+	"window": {
+		"width": 936,
+		"height": 1018,
+		"useBorderless": true,
+		"x": 16,
+		"y": 10,
+		"maximized": false
+	},
+	"lyric": {
+		"x": 560,
+		"y": 990,
+		"width": 800,
+		"height": 136,
+		"config": {
+			"isLock": false,
+			"playedColor": "#fe7971",
+			"unplayedColor": "#ccc",
+			"shadowColor": "rgba(0, 0, 0, 0.5)",
+			"fontFamily": "system-ui",
+			"fontSize": 24,
+			"fontWeight": 400,
+			"showTran": true,
+			"showWordLyrics": true,
+			"isDoubleLine": true,
+			"position": "both",
+			"limitBounds": false,
+			"textBackgroundMask": false,
+			"backgroundMaskColor": "rgba(0, 0, 0, 0.5)",
+			"alwaysShowPlayInfo": false,
+			"animation": true
+		}
+	},
+	"taskbarLyric": {
+		"position": "auto",
+		"autoMaxWidth": true,
+		"maxWidth": 400,
+		"colorMode": "taskbar",
+		"doubleLine": true,
+		"showTranslation": true,
+		"showCover": true,
+		"wordByWord": true,
+		"fontSize": 14,
+		"fontFamily": ""
+	},
+	"windowStates": {
+		"taskbarLyric": {
+			"visible": false
+		}
+	},
+	"macos": {
+		"statusBarLyric": {
+			"enabled": false
+		}
+	},
+	"proxy": "",
+	"amllDbServer": "https://amlldb.bikonoo.com/ncm-lyrics/%s.ttml",
+	"cachePath": "/home/lennox/.config/SPlayer/DataCache",
+	"cacheLimit": 10,
+	"websocket": {
+		"enabled": false,
+		"port": 25885
+	},
+	"downloadThreadCount": 8,
+	"enableDownloadHttp2": true
+}

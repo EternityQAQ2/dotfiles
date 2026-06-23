@@ -20,3 +20,23 @@ authorized_keys
 # OS junk
 .DS_Store
 Thumbs.db
+
+# Cache / generated files
+**/cached_layouts
+**/rime/build/
+**/rime/*.userdb/
+**/rime/sync/
+
+# SPlayer runtime data (keep config.json only)
+config/SPlayer/logs/
+config/SPlayer/Crashpad/
+config/SPlayer/*-journal
+config/SPlayer/Cookies*
+config/SPlayer/DIPS*
+config/SPlayer/Trust*
+config/SPlayer/SharedStorage*
+config/SPlayer/Local\ State
+config/SPlayer/Network*
+config/SPlayer/.updaterId
+config/SPlayer/Shared\ Dictionary/
+config/SPlayer/DataCache/

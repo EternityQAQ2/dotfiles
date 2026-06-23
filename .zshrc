@@ -115,7 +115,6 @@ export NVM_DIR="$HOME/.nvm"
 
 
 export ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic
-# export ANTHROPIC_AUTH_TOKEN="your-api-token-here"  # ⚠️ Never commit real tokens
 export ANTHROPIC_MODEL=deepseek-v4-pro
 export ANTHROPIC_DEFAULT_OPUS_MODEL=deepseek-v4-pro
 export ANTHROPIC_DEFAULT_SONNET_MODEL=deepseek-v4-pro
